@@ -26,11 +26,11 @@ change a link in every page when you change it in one.
 
 `.nojekyll` tells GitHub to serve the files as they are.
 
-## Adding the tour video
+## The tour video
 
-Open `tour.html` and find the comment marked `TOUR VIDEO`. Replace the placeholder block
-under it with the player for wherever the video is hosted. The comment has ready-made
-snippets for YouTube (privacy-enhanced, no cookies until play), Vimeo and a plain .mp4.
+`tour.html` embeds the YouTube video `-yufihGzJeA` in privacy-enhanced mode
+(`youtube-nocookie.com`, no cookies until someone presses play). To change the video, replace
+that ID in the iframe and in the "Watch it on YouTube" link below it.
 
 ## When the app is on the App Store
 

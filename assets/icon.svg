@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2f36"/><stop offset="1" stop-color="#141519"/></linearGradient>
+<linearGradient id="or" x1="0" y1="1" x2="0" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#e8470f"/><stop offset=".55" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ffab45"/></linearGradient>
+<mask id="m"><rect width="1024" height="1024" fill="#000"/><path d="M512 735 L512 600 C512 495 452 420 360 330" fill="none" stroke="#fff" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(360.0 330.0) rotate(-135.6)"><path d="M-6 -92 L122 0 L-6 92 Z" fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round"/></g><path d="M512 735 L512 600 C512 495 572 420 664 330" fill="none" stroke="#fff" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(664.0 330.0) rotate(-44.4)"><path d="M-6 -92 L122 0 L-6 92 Z" fill="#fff" stroke="#fff" stroke-width="24" stroke-linejoin="round"/></g></mask></defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="3"/>
+<rect x="200" y="240" width="624" height="640" fill="url(#or)" mask="url(#m)"/></svg>

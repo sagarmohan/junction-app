@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Junction</title>
+  <meta name="description" content="Help with Junction, the free Mac app for the Ender 3 V2 3D Printer: getting started, connecting Claude, common problems and how to contact us.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:title" content="Support · Junction">
+  <meta property="og:description" content="Help with Junction, the free Mac app for the Ender 3 V2 3D Printer: getting started, connecting Claude, common problems and how to contact us.">
+  <meta property="og:image" content="assets/icon-512.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/icon-256.png" alt="" width="30" height="30"><span>Junction</span></a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="tour.html">Tour</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="page">
+      <div class="wrap narrow">
+        <h1>Support</h1>
+        <p class="updated">Help with Junction for the Ender 3 V2 3D Printer.</p>
+
+        <div class="callout"><p><strong>Need help?</strong> Email <a href="mailto:junction@sagarmohan.com">junction@sagarmohan.com</a>. In the app, <strong>Send Feedback</strong> opens an email with Junction's version and your macOS version filled in, which helps us answer faster.</p></div>
+
+        <h2>What you need</h2>
+        <ul>
+          <li>A Mac with macOS 14 Sonoma or later, Apple silicon or Intel.</li>
+          <li>A Creality Ender 3 V2 3D Printer running Marlin firmware, and a USB cable that carries data.</li>
+          <li>For printing with Claude: the Claude desktop app on the same Mac.</li>
+          <li>For slicing models: PrusaSlicer or OrcaSlicer, if you want Junction to slice for you. It isn't needed to print G-code.</li>
+        </ul>
+
+        <h2>Getting started</h2>
+        <ol>
+          <li>Plug the printer into your Mac with its USB cable and turn the printer on.</li>
+          <li>Open Junction. In the connection row at the bottom of the sidebar, pick the port named <code>usbserial-&hellip;</code> and press <strong>Connect</strong>.</li>
+          <li>The row turns green and temperatures start to arrive. Connecting doesn't restart the printer, so it's safe to connect while a print is already running.</li>
+          <li>Add a G-code file to the Print Queue, check the 3D preview, and press <strong>Print</strong>.</li>
+        </ol>
+        <p>The full User Guide is built into the app: <strong>Help &rsaquo; Junction User Guide</strong>, or press <kbd>&#8984;?</kbd> for short help on any screen. There's also a <a href="tour.html">video tour</a>.</p>
+
+        <h2>Printing with Claude</h2>
+        <p>Open <strong>Junction &rsaquo; Connect to Claude&hellip;</strong> and follow the steps. Then ask Claude something like "Make a 20 mm test cube and add it to my Junction print queue." The file appears in the Print Queue within a few seconds, marked as coming from Claude.</p>
+        <p>Claude can add files to the queue, list it and remove items. It can't start, stop or change a print. You always press Print yourself.</p>
+
+        <h2>Ways to print</h2>
+        <table>
+          <thead><tr><th>Method</th><th>Best for</th><th>Mac needed during the print?</th></tr></thead>
+          <tbody>
+            <tr><td>Put on card and print</td><td>Almost everything (the default)</td><td>No, once it has started</td></tr>
+            <tr><td>Put on card</td><td>Lining up prints for later</td><td>No</td></tr>
+            <tr><td>Print over USB</td><td>Short prints and quick tests</td><td>Yes, awake and connected</td></tr>
+            <tr><td>SD card in a Mac card reader</td><td>Very large files</td><td>No</td></tr>
+          </tbody>
+        </table>
+
+        <h2>Common problems</h2>
+        <dl class="faq">
+          <dt>The printer isn't in the port list.</dt>
+          <dd>Check that the cable carries data (some charge-only cables don't), try another USB port on the Mac, and press the rescan arrow.</dd>
+          <dt>Junction says "The port is in use by another app".</dt>
+          <dd>Only one app can talk to the printer at a time. Quit any slicer or terminal app that has the printer open, then connect again.</dd>
+          <dt>Claude doesn't see Junction.</dt>
+          <dd>Restart the Claude app after connecting, then press <strong>Check again</strong> in Connect to Claude.</dd>
+          <dt>The print view, layers or time left aren't moving.</dt>
+          <dd>Junction needs the same G-code file the printer is running. Prints sent from Junction load it automatically. For prints started from the printer's own screen, open the file in Junction, or set a sliced-files folder in Settings so Junction finds it by itself.</dd>
+          <dt>Junction can't find my slicer, or the slicer test fails.</dt>
+          <dd>Install PrusaSlicer or OrcaSlicer from its maker's website and open it once. For OrcaSlicer, add the Creality Ender-3 V2 printer in it, quit it, then test again in Junction's Settings.</dd>
+          <dt>Junction says "Printer power looks off".</dt>
+          <dd>The printer's board can run on USB power alone, but it can't heat. Turn on the printer's power switch.</dd>
+          <dt>Uploading to the SD card is slow.</dt>
+          <dd>That's the printer's USB speed, a few KB a second. For very large files, copy them to the SD card with a card reader on your Mac.</dd>
+          <dt>macOS won't open a downloaded copy of Junction.</dt>
+          <dd>This applies to the download from outside the App Store only. Open System Settings &rsaquo; Privacy &amp; Security and press <strong>Open Anyway</strong> next to Junction.</dd>
+        </dl>
+
+        <h2>Safety</h2>
+        <p>3D printers get hot and move on their own. Stay nearby while a print runs, keep the printer clear of anything flammable, and check every file before you press Print, including G-code written by Claude or any other AI. Read the full <a href="terms.html">terms and disclaimers</a>.</p>
+
+        <h2>Privacy</h2>
+        <p>Junction collects no data. See the <a href="privacy.html">privacy policy</a>.</p>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Junction is a free Mac app. It isn't made by, affiliated with or endorsed by Creality or Anthropic. Creality and Ender are trademarks of Creality. Claude is a trademark of Anthropic. Mac and App Store are trademarks of Apple Inc.</p>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="mailto:junction@sagarmohan.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
